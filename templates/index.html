@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>YouTube Downloader</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+        }
+
+        .container {
+            background: #bbbbbb;
+            padding: 30px 25px;
+            border-radius: 10px;
+            width: 360px;
+            text-align: center;
+            box-shadow: 0 0 12px rgba(0,0,0,0.6);
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            font-weight: 500;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            border-radius: 6px;
+            border: none;
+            outline: none;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            border-radius: 6px;
+            border: none;
+            background: #2563eb;
+            color: white;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+
+        .success {
+            margin-top: 12px;
+            font-size: 13px;
+            color: #22c55e;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>YouTube Downloader</h2>
+
+    <form method="POST">
+        <input type="text" name="url" placeholder="Enter YouTube link" required>
+        <button type="submit">Download</button>
+    </form>
+
+    {% if success %}
+    <div class="success">Download completed.</div>
+    {% endif %}
+</div>
+
+</body>
+</html>
